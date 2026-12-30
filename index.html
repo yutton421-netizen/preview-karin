@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>豊島かりんの宿｜豊島の古民家の宿</title>
+<meta name="description" content="香川県・豊島の唐櫃にある古民家の宿「豊島かりんの宿」。昭和期に建てられた総檜造りの2階建てで、1日1組限定、2階がゲスト専用です。唐櫃港まで徒歩3分、豊島美術館まで徒歩15分。送迎もできます。ご予約・お問い合わせはお電話でどうぞ。">
+<meta name="theme-color" content="#10283A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="豊島かりんの宿">
+<meta property="og:title" content="豊島かりんの宿｜豊島の古民家の宿">
+<meta property="og:description" content="豊島の夜、檜の家にひと組だけ。唐櫃港まで徒歩3分、1日1組限定の古民家の宿です。ご予約はお電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2310283A'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23EDF2F4' font-family='serif'%3E豊%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "豊島かりんの宿",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "香川県",
+    "addressLocality": "小豆郡土庄町",
+    "streetAddress": "豊島唐櫃2597-3"
+  },
+  "telephone": "080-2897-2703"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ===== 変数 ===== */
+:root {
+  /* 色: 瀬戸内の藍（基調）・朝もやの白・花梨の実（電話ボタン専用） */
+  --ink: #10283A;
+  --ink-soft: #47606F;
+  --ink-line: rgba(16, 40, 58, .22);
+  --mist: #EDF2F4;
+  --mist-soft: #B4C5CF;
+  --mist-line: rgba(237, 242, 244, .24);
+  --karin: #DFB445;
+  --karin-hover: #EBC562;
+
+  /* フォント */
+  --font-display: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  /* 文字サイズ（スマホ） */
+  --fs-xl: 45px;
+  --fs-l: 30px;
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  /* 余白（8の倍数） */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 40px;
+  --sp-5: 64px;
+  --sp-6: 96px;
+  --section: 96px;
+  --gutter: 20px;
+
+  --container: 1100px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.86) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px;
+    --fs-l: 40px;
+    --fs-m: 32px;
+    --fs-s: 24px;
+    --section: 120px;
+    --gutter: 40px;
+  }
+}
+
+/* ===== 基本 ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom));
+  background: var(--ink);
+  color: var(--ink);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.4; letter-spacing: .08em; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; filter: var(--photo); }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.photo { overflow: hidden; background: #33424C; border-radius: var(--radius); }
+
+/* セクション共通 */
+.section { padding-block: var(--section); }
+.section-light { background: var(--mist); color: var(--ink); }
+.section-dark { background: var(--ink); color: var(--mist); }
+.section-title { font-size: var(--fs-l); }
+.section-label {
+  margin-bottom: var(--sp-2);
+  font: 500 var(--fs-note)/1.4 var(--font-display);
+  letter-spacing: .24em;
+}
+.section-light .section-label { color: var(--ink-soft); }
+.section-dark .section-label { color: var(--mist-soft); }
+
+/* 電話ボタン（花梨色はここだけに使う） */
+.call-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  padding: 12px 40px;
+  background: var(--karin);
+  color: var(--ink);
+  border-radius: var(--radius);
+  text-decoration: none;
+  text-align: center;
+  transition: background-color .2s;
+}
+.call-button:hover { background: var(--karin-hover); }
+.call-button:focus-visible { outline-color: var(--mist); }
+.call-button-label { font-weight: 500; line-height: 1.6; letter-spacing: .04em; }
+.call-button-number { font: 600 20px/1.4 var(--font-display); letter-spacing: .08em; }
+
+.tel-link { display: inline-block; padding-block: 8px; font: 600 var(--fs-s)/1.4 var(--font-display); letter-spacing: .06em; text-decoration: none; border-bottom: 1px solid currentColor; white-space: nowrap; }
+
+/* ===== ヘッダー ===== */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: #fff; }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; max-width: none; padding-block: 12px; }
+.header-name { font: 600 16px/1.4 var(--font-display); letter-spacing: .16em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 16px; border: 1px solid rgba(255, 255, 255, .6); border-radius: var(--radius); font-size: 14px; font-weight: 500; text-decoration: none; }
+.header-call:hover { background: rgba(255, 255, 255, .14); }
+
+/* ===== ファーストビュー ===== */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: #1C4663; color: #fff; }
+.hero-photo { position: absolute; inset: 0; isolation: isolate; }
+.hero-photo img { object-position: 50% 50%; animation: hero-zoom 20s ease-out both; }
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, #8FAFC6 0%, #6688A2 40%, #6688A2 60%, #A9C0D0 75%);
+  mix-blend-mode: multiply;
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(10, 28, 42, .4) 0%, rgba(10, 28, 42, .26) 48%, rgba(10, 28, 42, .2) 62%, rgba(10, 28, 42, .82) 100%);
+}
+@keyframes hero-zoom { to { transform: scale(1.08); } }
+.hero-inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: var(--sp-3); max-width: none; padding-top: 88px; padding-bottom: calc(var(--sp-3) + env(safe-area-inset-bottom)); }
+.hero-titles { display: flex; flex-direction: row-reverse; gap: var(--sp-3); align-items: flex-start; }
+.hero-name { writing-mode: vertical-rl; font-size: var(--fs-xl); line-height: 1; letter-spacing: .16em; white-space: nowrap; }
+.hero-copy { writing-mode: vertical-rl; margin-top: var(--sp-5); font: 500 23px/1.9 var(--font-display); letter-spacing: .16em; white-space: nowrap; }
+.hero-copy span { display: block; }
+.hero-copy span:nth-child(2) { padding-top: 1.2em; }
+.hero-copy span:nth-child(3) { padding-top: 2.4em; }
+.hero-sub { margin-bottom: var(--sp-3); }
+.hero .call-button { width: 100%; }
+@media (max-width: 767px) and (max-height: 700px) {
+  .hero-inner { padding-top: 72px; gap: var(--sp-2); padding-bottom: var(--sp-2); }
+  .hero-name { font-size: 40px; letter-spacing: .1em; }
+  .hero-copy { margin-top: var(--sp-3); font-size: 20px; }
+  .hero-sub { margin-bottom: var(--sp-2); }
+}
+@media (min-width: 768px) {
+  .hero-inner { padding-top: 104px; padding-bottom: var(--sp-5); }
+  .hero-titles { gap: var(--sp-5); }
+  .hero-name { letter-spacing: .28em; }
+  .hero-copy { margin-top: var(--sp-6); font-size: var(--fs-m); }
+  .hero .call-button { width: auto; }
+}
+@media (min-width: 1024px) {
+  .hero-inner { flex-direction: row-reverse; padding-inline: var(--sp-6); }
+  .hero-action { align-self: flex-end; }
+}
+
+/* ===== 選ばれる理由 ===== */
+.reason-list { margin-top: var(--sp-5); }
+.reason { display: grid; gap: var(--sp-3); }
+.reason + .reason { margin-top: var(--sp-5); }
+.reason-photo { aspect-ratio: 3 / 2; }
+.reason:nth-child(odd) .reason-photo { margin-right: calc(var(--gutter) * -1); }
+.reason:nth-child(even) .reason-photo { margin-left: calc(var(--gutter) * -1); }
+.reason-text { display: grid; grid-template-columns: 40px 1fr; column-gap: var(--sp-2); padding-top: var(--sp-3); border-top: 1px solid var(--ink-line); }
+.reason-number { font: 500 20px/1.7 var(--font-display); color: var(--ink-soft); }
+.reason-title { font-size: var(--fs-s); }
+.reason-body { grid-column: 2; margin-top: var(--sp-2); }
+@media (min-width: 768px) {
+  .reason-list { margin-top: var(--sp-6); }
+  .reason { grid-template-columns: repeat(12, 1fr); align-items: end; }
+  .reason + .reason { margin-top: var(--sp-6); }
+  .reason:nth-child(n) .reason-photo { margin-inline: 0; grid-column: 1 / 8; grid-row: 1; }
+  .reason .reason-text { grid-column: 8 / 13; grid-row: 1; }
+  .reason:nth-child(even) .reason-photo { grid-column: 6 / 13; }
+  .reason:nth-child(even) .reason-text { grid-column: 1 / 6; }
+}
+
+/* ===== 宿の紹介 ===== */
+.stay { padding-top: 0; }
+.stay-main { aspect-ratio: 4 / 5; border-radius: 0; }
+.stay-main img { object-position: 45% 50%; }
+.stay-grid { display: grid; gap: var(--sp-5); margin-top: var(--sp-5); }
+.stay-body { margin-top: var(--sp-4); }
+.stay-hall { aspect-ratio: 3 / 4; margin-left: var(--sp-5); margin-right: calc(var(--gutter) * -1); }
+.stay-room { aspect-ratio: 4 / 3; }
+@media (max-width: 767px) { .photo-note { margin-top: calc(var(--sp-4) * -1); } }
+.photo-note { color: var(--mist-soft); font-size: var(--fs-note); }
+@media (min-width: 768px) {
+  .stay-main { aspect-ratio: auto; height: min(92vh, 56.25vw); }
+  .stay-main img { object-position: 50% 62%; }
+  .stay-grid { grid-template-columns: repeat(12, 1fr); grid-template-rows: auto 1fr auto; gap: var(--sp-5) var(--sp-3); margin-top: var(--sp-6); }
+  .stay-text { grid-column: 1 / 7; }
+  .stay-hall { grid-column: 8 / 13; grid-row: 1 / 3; margin: 0; align-self: start; }
+  .stay-room { grid-column: 1 / 7; align-self: end; }
+  .photo-note { grid-column: 1 / 13; margin-top: calc(var(--sp-4) * -1); }
+}
+
+/* ===== 宿泊案内 ===== */
+.guide-list { margin-top: var(--sp-5); border-bottom: 1px solid var(--ink-line); }
+.guide-row { padding-block: var(--sp-3); border-top: 1px solid var(--ink-line); }
+.guide-row dt { color: var(--ink-soft); }
+.guide-row dd { margin-top: var(--sp-1); }
+.guide-row dd > span { display: block; }
+.guide-main { font: 600 var(--fs-s)/1.6 var(--font-display); letter-spacing: .04em; white-space: nowrap; }
+@media (min-width: 768px) {
+  .guide-row { display: grid; grid-template-columns: 3fr 9fr; gap: var(--sp-3); align-items: baseline; padding-block: var(--sp-4); }
+  .guide-row dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); align-items: baseline; margin: 0; }
+}
+
+/* ===== アクセス ===== */
+.walk { margin-top: var(--sp-5); }
+.walk-caption { color: var(--mist-soft); }
+/* 宿を0分、豊島美術館を15分とした実寸比の線 */
+.walk-line { position: relative; height: 136px; margin-top: var(--sp-2); }
+.walk-line::before { content: ""; position: absolute; left: 0; right: 0; top: 88px; height: 1px; background: var(--mist-soft); transform-origin: left; }
+.walk-point { position: absolute; line-height: 1.5; white-space: nowrap; }
+.walk-point::after { content: ""; position: absolute; left: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--mist); }
+.walk-inn { left: 0; top: 104px; }
+.walk-inn::after { top: -20px; }
+.walk-port { left: 20%; top: 16px; }
+.walk-port::after { top: 68px; }
+.walk-museum { right: 0; top: 16px; text-align: right; }
+.walk-museum::after { left: auto; right: 0; top: 68px; }
+.walk-minutes { display: block; font: 600 var(--fs-s)/1.4 var(--font-display); }
+.js .walk-line::before { transform: scaleX(0); transition: transform 1.2s .3s ease; }
+.js .is-shown .walk-line::before { transform: none; }
+.access-grid { display: grid; gap: var(--sp-4); margin-top: var(--sp-5); }
+.access-info dt { color: var(--mist-soft); }
+.access-info dd + dt { margin-top: var(--sp-3); }
+.map-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--sp-2); text-underline-offset: 6px; }
+.map { aspect-ratio: 4 / 3; background: #33424C; border-radius: var(--radius); overflow: hidden; }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (min-width: 768px) {
+  .access-grid { grid-template-columns: 4fr 8fr; }
+  .map { aspect-ratio: 16 / 9; }
+}
+
+/* ===== よくある質問 ===== */
+.faq-list { margin-top: var(--sp-5); border-bottom: 1px solid var(--ink-line); }
+.faq-item { border-top: 1px solid var(--ink-line); }
+.faq-question { font-size: var(--fs-s); }
+.faq-toggle { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); width: 100%; min-height: 80px; padding: var(--sp-2) 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; margin-right: 4px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 1px; background: currentColor; transition: transform .3s; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-toggle[aria-expanded="true"] .faq-mark::after { transform: none; }
+.faq-answer { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq-answer > div { overflow: hidden; }
+.faq-answer p { max-width: 40em; padding-bottom: var(--sp-4); }
+.js .faq-question:has([aria-expanded="false"]) + .faq-answer { grid-template-rows: 0fr; visibility: hidden; }
+.faq-answer a { display: inline-block; padding-block: 8px; white-space: nowrap; text-underline-offset: 4px; }
+@media (min-width: 1024px) {
+  .faq .container { display: grid; grid-template-columns: 5fr 7fr; gap: var(--sp-5); }
+  .faq-list { margin-top: 0; }
+}
+
+/* ===== 最終CTA ===== */
+.closing { position: relative; display: grid; min-height: 88vh; min-height: 88svh; padding-block: var(--section); overflow: hidden; background: #1C4663; color: #fff; text-align: center; }
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 28, 42, .66), rgba(10, 28, 42, .6) 50%, var(--ink)); }
+.closing .container { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-5); }
+.closing-copy { writing-mode: vertical-rl; font-size: var(--fs-m); line-height: 1.9; letter-spacing: .2em; text-align: left; white-space: nowrap; }
+.closing-copy span { display: block; }
+.closing-copy span:nth-child(2) { padding-top: 1.2em; }
+.closing-copy span:nth-child(3) { padding-top: 2.4em; }
+.closing .call-button { width: 100%; max-width: 480px; min-height: 96px; }
+.closing .call-button-number { font-size: 24px; }
+@media (min-width: 768px) { .closing-copy { font-size: var(--fs-l); } }
+
+/* ===== フッター ===== */
+.site-footer { padding-block: var(--sp-5) var(--sp-3); background: var(--ink); color: var(--mist); }
+.footer-name { font: 600 var(--fs-s)/1.4 var(--font-display); letter-spacing: .16em; }
+.footer-address { margin-top: var(--sp-2); font-style: normal; }
+.footer-address a { display: inline-block; padding-block: 8px; text-underline-offset: 4px; }
+.footer-about { margin-top: var(--sp-3); }
+.footer-credit { margin-top: var(--sp-4); padding-top: var(--sp-2); border-top: 1px solid var(--mist-line); color: var(--mist-soft); font-size: var(--fs-note); }
+
+/* ===== スマホ固定バー ===== */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; padding-bottom: env(safe-area-inset-bottom); background: var(--karin); color: var(--ink); visibility: hidden; transform: translateY(100%); transition: transform .3s ease, visibility .3s; }
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar a { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); height: var(--bar); font-weight: 500; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -6px; }
+.call-bar-number { font: 600 18px/1 var(--font-display); letter-spacing: .06em; }
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+}
+
+/* ===== フェードイン ===== */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .js .walk-line::before { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== ヘッダー ===== -->
+<header class="site-header">
+  <div class="container">
+    <p class="header-name">豊島かりんの宿</p>
+    <a class="header-call" href="tel:08028972703">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== ファーストビュー ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-photo">
+      <picture>
+        <source media="(max-width: 767px) and (orientation: portrait)" srcset="https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=75&amp;w=800&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.52&amp;fp-y=.5" width="800" height="1500">
+        <img src="https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=75&amp;w=2200&amp;auto=format&amp;fit=crop 2200w" sizes="100vw" width="1600" height="1067" loading="eager" fetchpriority="high" alt="瀬戸内海の深い青と、沖に連なる島影、漁船の並ぶ防波堤" onerror="this.onerror=null;var s=this.parentNode.querySelector('source');if(s)s.remove();this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1786177475782-a94444e3c13b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+      </picture>
+    </div>
+    <div class="hero-inner container">
+      <div class="hero-titles">
+        <h1 class="hero-name">豊島かりんの宿</h1>
+        <p class="hero-copy"><span>豊島の夜、</span><span>檜の家に</span><span>ひと組だけ。</span></p>
+      </div>
+      <div class="hero-action">
+        <p class="hero-sub">香川・豊島の唐櫃にある総檜造りの古民家。<br>唐櫃港まで徒歩3分、1日1組限定の宿です。</p>
+        <a class="call-button" href="tel:08028972703">
+          <span class="call-button-label">電話で予約・問い合わせる</span>
+          <span class="call-button-number">080-2897-2703</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 選ばれる理由 ===== -->
+  <section class="section section-light" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label" lang="en">REASON</p>
+        <h2 class="section-title" id="reason-title"><span class="phrase">泊まり合わせる人の</span><span class="phrase">いない、</span><span class="phrase">豊島の一夜。</span></h2>
+      </div>
+      <ol class="reason-list">
+        <li class="reason">
+          <figure class="photo reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1767839507904-46980ac12d53?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.36" srcset="https://images.unsplash.com/photo-1767839507904-46980ac12d53?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.36 800w, https://images.unsplash.com/photo-1767839507904-46980ac12d53?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.36 1200w" sizes="(min-width: 768px) 640px, 100vw" width="1200" height="800" loading="lazy" alt="木枠の障子に斜めに差し込む日の光" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <span class="reason-number">01</span>
+            <h3 class="reason-title"><span class="phrase">檜の家に、</span><span class="phrase">1日1組限定</span></h3>
+            <p class="reason-body">昭和期に建てられた、総檜造りの古民家です。お迎えするのは1日にひと組だけ。ほかの組と同じ日に泊まることはありません。</p>
+          </div>
+        </li>
+        <li class="reason">
+          <figure class="photo reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 640px, 100vw" width="1200" height="800" loading="lazy" alt="障子に映る、庭木の葉のやわらかな影" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1767839507904-46980ac12d53?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <span class="reason-number">02</span>
+            <h3 class="reason-title"><span class="phrase">階段の上は、</span><span class="phrase">ゲスト専用</span></h3>
+            <p class="reason-body">2階建ての古民家の、2階がゲスト専用です。島を歩いて戻ったら、階段の上が自分たちの場所になります。</p>
+          </div>
+        </li>
+        <li class="reason">
+          <figure class="photo reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1786177475782-a94444e3c13b?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.74&amp;fp-z=1.5" srcset="https://images.unsplash.com/photo-1786177475782-a94444e3c13b?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.74&amp;fp-z=1.5 800w, https://images.unsplash.com/photo-1786177475782-a94444e3c13b?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.74&amp;fp-z=1.5 1200w" sizes="(min-width: 768px) 640px, 100vw" width="1200" height="800" loading="lazy" alt="凪いだ瀬戸内海に浮かぶ、三角の小さな島" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <span class="reason-number">03</span>
+            <h3 class="reason-title"><span class="phrase">港へ3分、</span><span class="phrase">豊島美術館へ15分</span></h3>
+            <p class="reason-body">唐櫃港までも、豊島美術館までも歩いて行けます。船の時間も作品の余韻も、急がずに。島歩きの拠点になる宿です。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 宿の紹介 ===== -->
+  <section class="section section-dark stay" aria-labelledby="stay-title">
+    <figure class="photo stay-main">
+      <img src="https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 190vw" width="1600" height="1064" loading="lazy" alt="灯りのともる木造の和室と、開いた障子の向こうに見える庭" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1595880275563-f9a6e74b0a8c?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </figure>
+    <div class="container stay-grid">
+      <div class="stay-text reveal">
+        <p class="section-label" lang="en">STAY</p>
+        <h2 class="section-title" id="stay-title"><span class="phrase">唐櫃の集落に、</span><span class="phrase">昭和の檜が</span><span class="phrase">息づいている。</span></h2>
+        <p class="stay-body">豊島かりんの宿は、総檜造りの2階建て。昭和期の古民家に、そのまま泊まります。港のある唐櫃の集落で、島の夜と朝を迎えてください。</p>
+      </div>
+      <figure class="photo stay-hall reveal" style="--delay:.1s">
+        <img src="https://images.unsplash.com/photo-1759310707204-ee8cfc4ca75d?q=80&amp;w=900&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=bottom" srcset="https://images.unsplash.com/photo-1759310707204-ee8cfc4ca75d?q=80&amp;w=600&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=bottom 600w, https://images.unsplash.com/photo-1759310707204-ee8cfc4ca75d?q=80&amp;w=900&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=bottom 900w" sizes="(min-width: 768px) 450px, 85vw" width="900" height="1200" loading="lazy" alt="格子窓から光が入る板張りの廊下と、奥に続く畳の部屋" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=900&amp;h=1200&amp;auto=format&amp;fit=crop'">
+      </figure>
+      <figure class="photo stay-room reveal">
+        <img src="https://images.unsplash.com/photo-1595880275563-f9a6e74b0a8c?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1595880275563-f9a6e74b0a8c?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1595880275563-f9a6e74b0a8c?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 540px, 100vw" width="1200" height="900" loading="lazy" alt="襖の奥に座卓が見える、ほの暗い和室" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop'">
+      </figure>
+      <p class="photo-note">このページの写真はイメージです。</p>
+    </div>
+  </section>
+
+  <!-- ===== 宿泊案内 ===== -->
+  <section class="section section-light" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label" lang="en">GUIDE</p>
+        <h2 class="section-title" id="guide-title"><span class="phrase">島へ渡る日が</span><span class="phrase">決まったら、</span><span class="phrase">電話を1本。</span></h2>
+      </div>
+      <dl class="guide-list reveal" style="--delay:.1s">
+        <div class="guide-row">
+          <dt>受け入れ</dt>
+          <dd><span class="guide-main">1日1組限定</span><span>ご希望の日が空いているか、電話でご確認ください。</span></dd>
+        </div>
+        <div class="guide-row">
+          <dt>お部屋</dt>
+          <dd><span class="guide-main">2階がゲスト専用</span><span>総檜造りの古民家の2階です。</span></dd>
+        </div>
+        <div class="guide-row">
+          <dt>送迎</dt>
+          <dd><span class="guide-main">送迎できます</span><span>ご希望の方は、予約の電話でお伝えください。</span></dd>
+        </div>
+        <div class="guide-row">
+          <dt>料金</dt>
+          <dd><span class="guide-main">お問い合わせください</span><span>日にちと人数を添えて、お電話ください。</span></dd>
+        </div>
+        <div class="guide-row">
+          <dt>予約・問い合わせ</dt>
+          <dd><span><a class="tel-link" href="tel:08028972703">080-2897-2703</a></span><span>豊島かりんの宿に直接つながります。</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===== アクセス ===== -->
+  <section class="section section-dark" aria-labelledby="access-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label" lang="en">ACCESS</p>
+        <h2 class="section-title" id="access-title"><span class="phrase">唐櫃港から3分。</span><span class="phrase">歩けば、もう宿の前。</span></h2>
+      </div>
+      <div class="walk reveal" style="--delay:.1s">
+        <p class="walk-caption">宿から歩く時間</p>
+        <ul class="walk-line">
+          <li class="walk-point walk-inn">豊島かりんの宿</li>
+          <li class="walk-point walk-port">唐櫃港<span class="walk-minutes">3分</span></li>
+          <li class="walk-point walk-museum">豊島美術館<span class="walk-minutes">15分</span></li>
+        </ul>
+      </div>
+      <div class="access-grid">
+        <div class="reveal">
+          <dl class="access-info">
+            <dt>所在地</dt>
+            <dd><span class="phrase">香川県小豆郡土庄町</span><span class="phrase">豊島唐櫃2597-3</span></dd>
+            <dt>電話番号</dt>
+            <dd><a class="tel-link" href="tel:08028972703">080-2897-2703</a></dd>
+          </dl>
+          <a class="map-link" href="https://maps.google.com/maps?q=%E9%A6%99%E5%B7%9D%E7%9C%8C%E5%B0%8F%E8%B1%86%E9%83%A1%E5%9C%9F%E5%BA%84%E7%94%BA%E8%B1%8A%E5%B3%B6%E5%94%90%E6%AB%832597-3" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+        </div>
+        <div class="map reveal" style="--delay:.1s">
+          <iframe src="https://maps.google.com/maps?q=%E9%A6%99%E5%B7%9D%E7%9C%8C%E5%B0%8F%E8%B1%86%E9%83%A1%E5%9C%9F%E5%BA%84%E7%94%BA%E8%B1%8A%E5%B3%B6%E5%94%90%E6%AB%832597-3&amp;output=embed" title="豊島かりんの宿の所在地を示すGoogleマップ" width="720" height="405" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== よくある質問 ===== -->
+  <section class="section section-light faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label" lang="en">FAQ</p>
+        <h2 class="section-title" id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になる3つのこと。</span></h2>
+      </div>
+      <div class="faq-list reveal" style="--delay:.1s">
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-1"><span>予約はどうすればよいですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><div><p>お電話で直接お申し込みください。空いている日や料金も、その場でお尋ねいただけます。<br><a href="tel:08028972703">080-2897-2703</a></p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-2"><span>港から近いですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><div><p>はい、唐櫃港まで徒歩3分です。船を降りたら、そのまま歩いてお越しいただけます。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-3"><span>同じ日に何組まで泊まれますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><div><p>1日1組までです。1日1組限定の宿なので、ほかの組と重なることはありません。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 最終CTA ===== -->
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="closing-photo">
+      <img src="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1468581264429-2548ef9eb732?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="空との境がとけていく、凪いだ藍色の海" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1699031847231-fda6325b2363?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container">
+      <h2 class="closing-copy reveal" id="closing-title"><span>豊島の夜、</span><span>檜の家に</span><span>ひと組だけ。</span></h2>
+      <a class="call-button reveal" style="--delay:.1s" href="tel:08028972703">
+        <span class="call-button-label">電話で予約・問い合わせる</span>
+        <span class="call-button-number">080-2897-2703</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">豊島かりんの宿</p>
+    <address class="footer-address">香川県小豆郡土庄町豊島唐櫃2597-3<br><a href="tel:08028972703">080-2897-2703</a></address>
+    <p class="footer-about">このサイトは豊島かりんの宿の紹介ページです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- ===== スマホ固定バー（ファーストビューを過ぎたら表示） ===== -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:08028972703"><span>電話する</span><span class="call-bar-number">080-2897-2703</span></a>
+</div>
+
+<script>
+(function () {
+  // アコーディオン
+  document.querySelectorAll('.faq-toggle').forEach(function (button) {
+    button.addEventListener('click', function () {
+      button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+    });
+  });
+
+  var bar = document.getElementById('call-bar');
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // 固定バー: ファーストビューが見えている間は出さない
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+
+  // フェードイン
+  var fade = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-shown');
+      fade.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(function (el) { fade.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
